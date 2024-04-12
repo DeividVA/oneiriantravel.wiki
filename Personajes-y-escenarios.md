@@ -8,6 +8,7 @@
   * Enfadado
   * Sonriente
   * Sorprendido
+  * Pensativo
 * Gato: cicatriz fina en un ojo, blanco con manchas negras y marrones, tamaño mediano
   * Mirando a los ojos (hacia la pantalla)
   * Mirando a un lado (hacia el callejón)
@@ -16,6 +17,7 @@
   * Sonriente
   * Irónico / sarcástico
   * Serio
+  * Enfadado / decepcionado
 * Sra. Cruz: mujer, hada con alas, guapa, hacia mediana edad (45-50), traje de reina de las nieves, elegante, habla en idioma poético
   * Normal (sonriente)
   * Irónica / sarcástica
