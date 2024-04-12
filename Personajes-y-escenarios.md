@@ -1,19 +1,36 @@
 ## Personajes
-* Alex
-* Gato
-* Cheese
-* Sra. Cruz
-* Sr. Florián
-* Oddstrong
-
+* Alex: protagonista, joven, traje de chaqueta, castaño, delgado. Lleva esa ropa porque va a la cena de navidad de la empresa
+  * Hablando normal
+  * Silencio
+  * Triste
+  * Preocupado (puede ser la misma)
+  * Depresivo (puede ser la misma)
+  * Enfadado
+  * Sonriente
+  * Sorprendido
+* Gato: cicatriz fina en un ojo, blanco con manchas negras y marrones, tamaño mediano
+  * Mirando a los ojos (hacia la pantalla)
+  * Mirando a un lado (hacia el callejón)
+* Cheese: joven andrógino, cicatriz fina en un ojo, pelo blanco ¿o de algún color (¿azul, verde, rosa?)?
+  * Hablando normal
+  * Sonriente
+  * Irónico / sarcástico
+  * Serio
+* Sra. Cruz: mujer, hada con alas, guapa, hacia mediana edad (45-50), traje de reina de las nieves, elegante, habla en idioma poético
+  * Normal (sonriente)
+  * Irónica / sarcástica
+* Sr. Florián: rana antropomórfica que habla en élfico, ojos saltones, traje nobiliar medieval, Frog de Chrono Trigger
+  * Normal (sonriente)
+* Oddstrong: cabeza de Ibis, como el dios egipcio Thot, habla con gruñidos y silencios, ¿traje egipcio o traje de sacerdote?
+  * Normal (hierático)
 
 ## Escenarios
-* Calles de Puerto Viejo
-* ¿Callejón?
-* Barrio del Muro
-* Afueras del restaurante
-* Mundo Onírico, Templo (dentro del restaurante)
-* Altar / mesa en el templo
+* Calles de Puerto Viejo: ciudad pequeña, con aspecto añejo y descuidado
+* ¿Callejón? El gato conduce a Alex por aquí, pero se ve muy poco. Se podría mostrar con el diálogo
+* Barrio del Muro: en el centro de la ciudad, aspecto antiguo y sucio, plaza pequeña y casas alrededor, hay un bidón de basura abierto
+* Afueras del restaurante: al fondo se ve la entrada del restaurante, toldo rojo, escaparate, luz tenue en el interior
+* Mundo Onírico, Templo (dentro del restaurante): sala enorme y solo iluminada por luz de antorchas lejanas
+* Altar / mesa en el templo: comida extraña y fantástica, copas y platos "historiados". Iluminación de "foco" sobre la mesa
 
 ## Objetos
 * Reloj viejo
@@ -21,3 +38,7 @@
   * Reloj infantil con correa de metal
   * Reloj infantil con correa de goma
 * Diccionario Onírico Multilingüe
+* Dibujos infantiles
+  * Jugando a la pelota con amigos en la calle
+  * En clase tirando bolas de papel
+  * Playa de Puerto Viejo
