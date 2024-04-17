@@ -48,7 +48,7 @@
 ## Herramientas
 
 Personajes
-https://perchance.org/ai-anime-generator Cinematic style
+https://perchance.org/ai-anime-generator 
 
 Escenarios y objetos
 https://huggingface.co/spaces/Linaqruf/animagine-xl
