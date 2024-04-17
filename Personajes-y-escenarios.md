@@ -1,30 +1,30 @@
 ## Personajes
 * Alex: protagonista, joven, traje de chaqueta, castaño, delgado. Lleva esa ropa porque va a la cena de navidad de la empresa
-  * Hablando normal
-  * Silencio
-  * Triste
-  * Preocupado (puede ser la misma)
-  * Depresivo (puede ser la misma)
-  * Enfadado
-  * Sonriente
-  * Sorprendido
-  * Pensativo
+  * [ ] Hablando normal
+  * [ ] Silencio
+  * [ ] Triste
+  * [ ] Preocupado (puede ser la misma)
+  * [ ] Depresivo (puede ser la misma)
+  * [ ] Enfadado
+  * [ ] Sonriente
+  * [ ] Sorprendido
+  * [ ] Pensativo
 * Gato: cicatriz fina en un ojo, blanco con manchas negras y marrones, tamaño mediano
-  * Mirando a los ojos (hacia la pantalla)
-  * Mirando a un lado (hacia el callejón)
+  * [X] Mirando a los ojos (hacia la pantalla)
+  * [ ] Mirando a un lado (hacia el callejón)
 * Cheese: joven andrógino, cicatriz fina en un ojo, pelo blanco ¿o de algún color (¿azul, verde, rosa?)?
-  * Hablando normal
-  * Sonriente
-  * Irónico / sarcástico
-  * Serio
-  * Enfadado / decepcionado
+  * [ ] Hablando normal
+  * [ ] Sonriente
+  * [ ] Irónico / sarcástico
+  * [ ] Serio
+  * [ ] Enfadado / decepcionado
 * Sra. Cruz: mujer, hada con alas, guapa, hacia mediana edad (45-50), traje de reina de las nieves, elegante, habla en idioma poético
-  * Normal (sonriente)
-  * Irónica / sarcástica
+  * [ ] Normal (sonriente)
+  * [ ] Irónica / sarcástica
 * Sr. Florián: rana antropomórfica que habla en élfico, ojos saltones, traje nobiliar medieval, Frog de Chrono Trigger
-  * Normal (sonriente)
+  * [X] Normal (sonriente)
 * Oddstrong: cabeza de Ibis, como el dios egipcio Thot, habla con gruñidos y silencios, ¿traje egipcio o traje de sacerdote?
-  * Normal (hierático)
+  * [X] Normal (hierático)
 
 ## Escenarios
 * Calles de Puerto Viejo: ciudad pequeña, con aspecto añejo y descuidado
