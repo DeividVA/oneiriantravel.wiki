@@ -15,8 +15,8 @@
   * [X] Hablando normal
   * [X] Sonriente
   * [X] Irónico / sarcástico
-  * [ ] Serio / preocupado
-  * [ ] Enfadado / decepcionado
+  * [X] Serio / preocupado
+  * [X] Enfadado / decepcionado
   * [X] Triste
 * Sra. Cruz: mujer, hada con alas, guapa, hacia mediana edad (45-50), traje de reina de las nieves, elegante, habla en idioma poético
   * [ ] Normal (sonriente)
