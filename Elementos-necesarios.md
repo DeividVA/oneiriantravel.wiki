@@ -11,7 +11,6 @@
   * [ ] Pensativo
 * Gato: cicatriz fina en un ojo, blanco con manchas negras y marrones, tamaño mediano
   * [X] Mirando a los ojos (hacia la pantalla)
-  * [ ] Mirando a un lado (hacia el callejón)
 * Cheese: joven andrógino, cicatriz fina en un ojo, pelo blanco ¿o de algún color (¿azul, verde, rosa?)?
   * [X] Hablando normal
   * [X] Sonriente
