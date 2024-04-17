@@ -13,11 +13,12 @@
   * [X] Mirando a los ojos (hacia la pantalla)
   * [ ] Mirando a un lado (hacia el callejón)
 * Cheese: joven andrógino, cicatriz fina en un ojo, pelo blanco ¿o de algún color (¿azul, verde, rosa?)?
-  * [ ] Hablando normal
-  * [ ] Sonriente
-  * [ ] Irónico / sarcástico
-  * [ ] Serio
+  * [X] Hablando normal
+  * [X] Sonriente
+  * [X] Irónico / sarcástico
+  * [ ] Serio / preocupado
   * [ ] Enfadado / decepcionado
+  * [X] Triste
 * Sra. Cruz: mujer, hada con alas, guapa, hacia mediana edad (45-50), traje de reina de las nieves, elegante, habla en idioma poético
   * [ ] Normal (sonriente)
   * [ ] Irónica / sarcástica
