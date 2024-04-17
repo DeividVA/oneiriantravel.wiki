@@ -54,7 +54,7 @@ Escenarios y objetos
 https://huggingface.co/spaces/Linaqruf/animagine-xl
 
 Quitar fondos
-https://removal.ai/es//upload
+https://www.remove.bg/
 
 Mejorar resolución
 https://www.upscayl.org/
