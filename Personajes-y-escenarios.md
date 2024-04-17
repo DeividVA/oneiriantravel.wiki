@@ -44,3 +44,20 @@
   * Jugando a la pelota con amigos en la calle
   * En clase tirando bolas de papel
   * Playa de Puerto Viejo
+
+## Herramientas
+
+Personajes
+https://perchance.org/ai-anime-generator Cinematic style
+
+Escenarios y objetos
+https://huggingface.co/spaces/Linaqruf/animagine-xl
+
+Quitar fondos
+https://removal.ai/es//upload
+
+Mejorar resolución
+https://www.upscayl.org/
+
+Cambiar expresiones
+https://huggingface.co/spaces/diffusers/stable-diffusion-xl-inpainting
