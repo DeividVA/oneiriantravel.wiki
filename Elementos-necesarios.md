@@ -28,11 +28,17 @@
 
 ## Escenarios
 * Calles de Puerto Viejo: ciudad pequeña, con aspecto añejo y descuidado
+  * [X] Hecho
 * ¿Callejón? El gato conduce a Alex por aquí, pero se ve muy poco. Se podría mostrar con el diálogo
+  * [ ] Hecho
 * Barrio del Muro: en el centro de la ciudad, aspecto antiguo y sucio, plaza pequeña y casas alrededor, hay un bidón de basura abierto
+  * [X] Hecho
 * Afueras del restaurante: al fondo se ve la entrada del restaurante, toldo rojo, escaparate, luz tenue en el interior
+  * [X] Hecho
 * Mundo Onírico, Templo (dentro del restaurante): sala enorme y solo iluminada por luz de antorchas lejanas
+  * [ ] Hecho
 * Altar / mesa en el templo: comida extraña y fantástica, copas y platos "historiados". Iluminación de "foco" sobre la mesa
+  * [ ] Hecho
 
 ## Objetos
 * Reloj viejo
