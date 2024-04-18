@@ -36,9 +36,9 @@
 * Afueras del restaurante: al fondo se ve la entrada del restaurante, toldo rojo, escaparate, luz tenue en el interior
   * [X] Hecho
 * Mundo Onírico, Templo (dentro del restaurante): sala enorme y solo iluminada por luz de antorchas lejanas
-  * [ ] Hecho
+  * [X] Hecho
 * Altar / mesa en el templo: comida extraña y fantástica, copas y platos "historiados". Iluminación de "foco" sobre la mesa
-  * [ ] Hecho
+  * [X] Hecho
 
 ## Objetos
 * Reloj viejo
