@@ -49,9 +49,9 @@
 * Diccionario Onírico Multilingüe
   * [X] Diccionario
 * Dibujos infantiles
-  * [ ] Jugando a la pelota con amigos en la calle
-  * [ ] En clase tirando bolas de papel
-  * [ ] Playa de Puerto Viejo
+  * [X] Jugando a la pelota con amigos en la calle
+  * [X] En clase tirando bolas de papel
+  * [X] Playa de Puerto Viejo
 
 ## Herramientas
 
