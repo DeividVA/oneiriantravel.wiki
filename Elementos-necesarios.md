@@ -19,8 +19,8 @@
   * [X] Enfadado / decepcionado
   * [X] Triste
 * Sra. Cruz: mujer, hada con alas, guapa, hacia mediana edad (45-50), traje de reina de las nieves, elegante, habla en idioma poético
-  * [ ] Normal (sonriente)
-  * [ ] Irónica / sarcástica
+  * [X] Normal (sonriente)
+  * [X] Irónica / sarcástica
 * Sr. Florián: rana antropomórfica que habla en élfico, ojos saltones, traje nobiliar medieval, Frog de Chrono Trigger
   * [X] Normal (sonriente)
 * Oddstrong: cabeza de Ibis, como el dios egipcio Thot, habla con gruñidos y silencios, ¿traje egipcio o traje de sacerdote?
@@ -30,7 +30,7 @@
 * Calles de Puerto Viejo: ciudad pequeña, con aspecto añejo y descuidado
   * [X] Hecho
 * ¿Callejón? El gato conduce a Alex por aquí, pero se ve muy poco. Se podría mostrar con el diálogo
-  * [ ] Hecho
+  * [X] Hecho
 * Barrio del Muro: en el centro de la ciudad, aspecto antiguo y sucio, plaza pequeña y casas alrededor, hay un bidón de basura abierto
   * [X] Hecho
 * Afueras del restaurante: al fondo se ve la entrada del restaurante, toldo rojo, escaparate, luz tenue en el interior
