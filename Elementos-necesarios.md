@@ -1,14 +1,14 @@
 ## Personajes
 * Alex: protagonista, joven, traje de chaqueta, castaño, delgado. Lleva esa ropa porque va a la cena de navidad de la empresa
-  * [ ] Hablando normal
-  * [ ] Silencio
-  * [ ] Triste
-  * [ ] Preocupado (puede ser la misma)
-  * [ ] Depresivo (puede ser la misma)
-  * [ ] Enfadado
-  * [ ] Sonriente
-  * [ ] Sorprendido
-  * [ ] Pensativo
+  * [X] Hablando normal
+  * [X] Silencio
+  * [X] Triste
+  * [X] Preocupado (puede ser la misma)
+  * [X] Depresivo (puede ser la misma)
+  * [X] Enfadado
+  * [X] Sonriente
+  * [X] Sorprendido
+  * [X] Pensativo
 * Gato: cicatriz fina en un ojo, blanco con manchas negras y marrones, tamaño mediano
   * [X] Mirando a los ojos (hacia la pantalla)
 * Cheese: joven andrógino, cicatriz fina en un ojo, pelo blanco ¿o de algún color (¿azul, verde, rosa?)?
