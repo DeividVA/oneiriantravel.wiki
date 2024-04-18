@@ -36,9 +36,10 @@
 
 ## Objetos
 * Reloj viejo
-  * Reloj infantil con correa de cuero
-  * Reloj infantil con correa de metal
-  * Reloj infantil con correa de goma
+  * [X] Reloj viejo estropeado
+  * [X] Reloj infantil con correa de cuero
+  * [X] Reloj infantil con correa de metal
+  * [X] Reloj infantil con correa de goma
 * Diccionario Onírico Multilingüe
 * Dibujos infantiles
   * Jugando a la pelota con amigos en la calle
