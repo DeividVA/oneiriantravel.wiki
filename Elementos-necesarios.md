@@ -47,10 +47,11 @@
   * [X] Reloj infantil con correa de metal
   * [X] Reloj infantil con correa de goma
 * Diccionario Onírico Multilingüe
+  * [X] Diccionario
 * Dibujos infantiles
-  * Jugando a la pelota con amigos en la calle
-  * En clase tirando bolas de papel
-  * Playa de Puerto Viejo
+  * [ ] Jugando a la pelota con amigos en la calle
+  * [ ] En clase tirando bolas de papel
+  * [ ] Playa de Puerto Viejo
 
 ## Herramientas
 
